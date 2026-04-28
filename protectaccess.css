@@ -1,0 +1,14 @@
+label{
+    color: aliceblue;
+    background-color: rgb(80, 80, 212);
+    border-radius: 5px;
+    padding: 5px 5px;
+    
+}
+input{
+    color: aliceblue;
+    background-color: rgb(80, 80, 212);
+    margin-bottom: 10px;
+    padding: 5px 5px;
+   justify-content: right;
+}
